@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assassin's Chronicle - Black Flag Resynced</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <span class="logo"><img src="images/logo_asc.png" class="logo-img" alt=""> ASSASSIN'S CHRONICLE</span>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#protagonistas">Protagonistas</a></li>
+                <li><a href="#noticias">Noticias</a></li>
+                <li><a href="#enviar">Enviar</a></li>
+                <li><a href="#login">Acceso</a></li>
+            </ul>
+            <button class="menu-btn" onclick="toggleMenu()">&#9776;</button>
+        </div>
+        <ul class="nav-mobile" id="navMobile">
+            <li><a href="#inicio" onclick="toggleMenu()">Inicio</a></li>
+            <li><a href="#protagonistas" onclick="toggleMenu()">Protagonistas</a></li>
+            <li><a href="#noticias" onclick="toggleMenu()">Noticias</a></li>
+            <li><a href="#enviar" onclick="toggleMenu()">Enviar</a></li>
+            <li><a href="#login" onclick="toggleMenu()">Acceso</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="hero">
+
+
+        <div class="hero-layout">
+
+            <div class="hero-gif">
+                <img src="images/asc_gif.gif" alt="Assassin's Creed gif">
+            </div>
+
+            <div class="hero-contenido">
+                <img src="images/pirata.png" class="hero-pirata" alt="Pirata">
+                <p class="hero-eyebrow">REMAKE OFICIAL 2026</p>
+                <h1>ASSASSIN'S CREED</h1>
+                <h2 class="titulo-blackflag">BLACK FLAG RESYNCED</h2>
+                <p class="hero-lema">Edward Kenway regresa. El Caribe nunca olvidara.</p>
+                <div class="hero-botones">
+                    <a href="#noticias" class="btn">Ver noticias</a>
+                    <a href="#protagonistas" class="btn btn-outline">Protagonistas</a>
+                </div>
+            </div>
+
+            <div class="hero-login">
+                <h3 class="hero-login-titulo"><img src="images/logo_asc.png" class="deco-img" alt=""> Acceso</h3>
+                <form action="/login" method="POST" class="formulario formulario-hero">
+                    <div class="campo">
+                        <label for="usuario-hero">Usuario</label>
+                        <input type="text" id="usuario-hero" name="usuario" placeholder="Nombre de usuario" required>
+                    </div>
+                    <div class="campo">
+                        <label for="contrasena-hero">Contrasena</label>
+                        <input type="password" id="contrasena-hero" name="contrasena" placeholder="Contrasena" required>
+                    </div>
+                    <p class="hint">Demo: <strong>admin</strong> / <strong>1234</strong></p>
+                    <button type="submit" class="btn btn-login btn-hero-login">Entrar</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="credo">
+        <div class="credo-contenido">
+            <h2 class="credo-frase">"Nada es verdad. Todo esta permitido."</h2>
+            <div class="credo-explicacion">
+                <div class="credo-parte">
+                    <h3>«Nada es verdad»</h3>
+                    <p>Es darse cuenta de que los cimientos de la sociedad y sus leyes son fragiles y construcciones humanas. Nos enseña a cuestionar todo y no seguir dogmas ciegamente.</p>
+                </div>
+                <div class="credo-parte">
+                    <h3>«Todo esta permitido»</h3>
+                    <p>Es entender que somos los arquitectos de nuestras propias acciones y debemos asumir la responsabilidad y las consecuencias de las mismas, sean estas buenas o tragicas.</p>
+                </div>
+            </div>
+        </div>
+        <blockquote class="credo-cita">
+            <cite>— Ezio Auditore da Firenze</cite>
+        </blockquote>
+    </section>
+
+    <section id="protagonistas" class="protagonistas">
+        <h2 class="seccion-titulo"><img src="images/logo_asc.png" class="deco-img" alt=""> Protagonistas de la Saga <img src="images/logo_asc.png" class="deco-img" alt=""></h2>
+        <p class="seccion-sub">Los Assassins que marcaron la historia de la Hermandad</p>
+
+        <div class="protag-scroll">
+
+            <div class="protag-card protag-destacado">
+                <div class="protag-badge">BLACK FLAG RESYNCED</div>
+                <img src="images/Edward.png" alt="Edward Kenway" class="protag-img">
+                <div class="protag-info">
+                    <h3>Edward Kenway</h3>
+                    <p class="protag-juego">Black Flag (2013) &bull; Resynced (2026)</p>
+                    <p class="protag-desc">Pirata gales que descubrio la verdad detras del Observatorio.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Altair.png" alt="Altair Ibn-La'Ahad" class="protag-img">
+                <div class="protag-info">
+                    <h3>Altair Ibn-La'Ahad</h3>
+                    <p class="protag-juego">Assassin's Creed (2007)</p>
+                    <p class="protag-desc">El Maestro Assassin que reformo la Hermandad desde sus cimientos.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Ezio.png" alt="Ezio Auditore da Firenze" class="protag-img">
+                <div class="protag-info">
+                    <h3>Ezio Auditore da Firenze</h3>
+                    <p class="protag-juego">AC II / Brotherhood / Revelations</p>
+                    <p class="protag-desc">El Assassin italiano mas querido de toda la saga.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Desmond.png" alt="Desmond Miles" class="protag-img">
+                <div class="protag-info">
+                    <h3>Desmond Miles</h3>
+                    <p class="protag-juego">AC I &rarr; AC III (2007-2012)</p>
+                    <p class="protag-desc">El descendiente moderno que conecto pasado y presente desde el Animus.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Connor.png" alt="Connor Ratonhnhaketon" class="protag-img">
+                <div class="protag-info">
+                    <h3>Connor / Ratonhnhaké:ton</h3>
+                    <p class="protag-juego">Assassin's Creed III (2012)</p>
+                    <p class="protag-desc">Guerrero mohawk que lucho por la libertad en la Revolucion Americana.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Shay.png" alt="Shay Patrick Cormac" class="protag-img">
+                <div class="protag-info">
+                    <h3>Shay Patrick Cormac</h3>
+                    <p class="protag-juego">Assassin's Creed Rogue (2014)</p>
+                    <p class="protag-desc">El unico protagonista que traiciono la Hermandad para unirse a los Templarios.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Arno.png" alt="Arno Dorian" class="protag-img">
+                <div class="protag-info">
+                    <h3>Arno Dorian</h3>
+                    <p class="protag-juego">Assassin's Creed Unity (2014)</p>
+                    <p class="protag-desc">Assassin frances atrapado entre el amor y el deber en la Revolucion.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Jacob_Evie.png" alt="Jacob y Evie Frye" class="protag-img">
+                <div class="protag-info">
+                    <h3>Jacob &amp; Evie Frye</h3>
+                    <p class="protag-juego">Assassin's Creed Syndicate (2015)</p>
+                    <p class="protag-desc">Los gemelos Assassins que liberaron Londres de las garras de los Templarios.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Bayek.png" alt="Bayek de Siwa" class="protag-img">
+                <div class="protag-info">
+                    <h3>Bayek de Siwa</h3>
+                    <p class="protag-juego">Assassin's Creed Origins (2017)</p>
+                    <p class="protag-desc">El primer Medjay. El hombre que fundo la Hermandad de Assassins.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Kassandra.png" alt="Kassandra" class="protag-img">
+                <div class="protag-info">
+                    <h3>Kassandra / Alexios</h3>
+                    <p class="protag-juego">Assassin's Creed Odyssey (2018)</p>
+                    <p class="protag-desc">Misthios espartana portadora del Lanzamiento de Leonidas.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Eivor.png" alt="Eivor Varinsdottir" class="protag-img">
+                <div class="protag-info">
+                    <h3>Eivor Varinsdottir</h3>
+                    <p class="protag-juego">Assassin's Creed Valhalla (2020)</p>
+                    <p class="protag-desc">Guerrera vikinga que llevo su clan a conquistar las tierras britanicas.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Basim.png" alt="Basim Ibn Ishaq" class="protag-img">
+                <div class="protag-info">
+                    <h3>Basim Ibn Ishaq</h3>
+                    <p class="protag-juego">Assassin's Creed Mirage (2023)</p>
+                    <p class="protag-desc">Ladron de Bagdad que encontro su verdadero destino en la Hermandad.</p>
+                </div>
+            </div>
+
+            <div class="protag-card">
+                <img src="images/Naoe.png" alt="Naoe" class="protag-img">
+                <div class="protag-info">
+                    <h3>Naoe</h3>
+                    <p class="protag-juego">Assassin's Creed Shadows (2024)</p>
+                    <p class="protag-desc">Shinobi del Japon feudal, silenciosa y letal como la oscuridad.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="noticias" class="noticias">
+        <h2 class="seccion-titulo"><img src="images/logo_asc.png" class="deco-img" alt=""> Noticias 2026 <img src="images/logo_asc.png" class="deco-img" alt=""></h2>
+
+        <div class="posts-grid">
+
+            <article class="post post-destacado">
+                <div class="post-tag">OFICIAL</div>
+                <h3>Black Flag Resynced: Fecha de lanzamiento confirmada para agosto 2026</h3>
+                <p class="post-meta">Por <strong>UbisoftNews</strong> &bull; 28 May 2026</p>
+                <p>Ubisoft confirmo la fecha definitiva del remake de Black Flag. El Jackdaw regresa completamente rehecho en Anvil Next 5.0, con mecanicas de navegacion renovadas y graficos de nueva generacion.</p>
+                <a href="#" class="link-leer">Leer mas &rarr;</a>
+            </article>
+
+            <article class="post post-destacado">
+                <div class="post-tag">PRIMERAS IMPRESIONES</div>
+                <h3>Jugamos 3 horas de Black Flag Resynced: esto es lo que vimos</h3>
+                <p class="post-meta">Por <strong>Kraken_Hunter</strong> &bull; 20 May 2026</p>
+                <p>Tuvimos acceso anticipado al remake. El combate naval es espectacular, las peleas cuerpo a cuerpo se sienten completamente nuevas y Nassau esta mas viva que nunca.</p>
+                <a href="#" class="link-leer">Leer mas &rarr;</a>
+            </article>
+
+            <article class="post">
+                <div class="post-tag">COMPARATIVA</div>
+                <h3>Black Flag 2013 vs Resynced 2026: comparativa grafica</h3>
+                <p class="post-meta">Por <strong>PixelAssassin</strong> &bull; 15 May 2026</p>
+                <p>Comparamos capturas de ambas versiones lado a lado. El agua, la vegetacion y los modelos de personajes son irreconocibles. Edward jamas se habia visto tan bien.</p>
+                <a href="#" class="link-leer">Leer mas &rarr;</a>
+            </article>
+
+            <article class="post">
+                <div class="post-tag">GUIA</div>
+                <h3>AC Shadows: Todos los santuarios de Inari, guia completa</h3>
+                <p class="post-meta">Por <strong>Naoe_Shinobi</strong> &bull; 10 May 2026</p>
+                <p>Con el DLC "Camino del Kitsune" ya disponible, actualizamos nuestra guia de los 42 santuarios de Inari del mapa base. Incluye ubicaciones del nuevo DLC.</p>
+                <a href="#" class="link-leer">Leer mas &rarr;</a>
+            </article>
+
+            <article class="post">
+                <div class="post-tag">COMUNIDAD</div>
+                <h3>Fan reproduce el Jackdaw en escala real con LEGO: 80.000 piezas</h3>
+                <p class="post-meta">Por <strong>MasterBuilder_AC</strong> &bull; 02 May 2026</p>
+                <p>Un fan holandes llevo 14 meses construyendo una replica del barco de Edward Kenway con piezas de LEGO. El resultado tiene 1.8 metros de largo y esta en camino a record mundial.</p>
+                <a href="#" class="link-leer">Leer mas &rarr;</a>
+            </article>
+
+            <article class="post">
+                <div class="post-tag">HISTORIA</div>
+                <h3>La historia completa de los Kenway: Edward, Haytham y Connor explicada</h3>
+                <p class="post-meta">Por <strong>Mentor_Ezio</strong> &bull; 25 Abr 2026</p>
+                <p>Con la llegada de Resynced, repasamos el arco familiar mas tragico de toda la saga: como el hijo del pirata mas libre acabo convirtiendose en lider de los Templarios.</p>
+                <a href="#" class="link-leer">Leer mas &rarr;</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="enviar" class="enviar">
+        <h2 class="seccion-titulo"><img src="images/logo_asc.png" class="deco-img" alt=""> Enviar <img src="images/logo_asc.png" class="deco-img" alt=""></h2>
+        <p class="seccion-sub">Tienes una noticia, rumor o guia? Compartela con la comunidad.</p>
+        <form action="/contacto" method="POST" class="formulario">
+            <div class="campo">
+                <label for="nombre">Nombre o Alias</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre o alias de la comunidad" required>
+            </div>
+            <div class="campo">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+            <div class="campo">
+                <label for="mensaje">Noticia o mensaje</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Describe la noticia, rumor o guia que quieres publicar..." rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+
+
+    <footer>
+        <div class="footer-symbol">&#9660; <img src="images/logo_asc.png" class="deco-img" alt=""> &#9650;</div>
+        <p>ASSASSIN'S CHRONICLE &mdash; Foro no oficial de la saga</p>
+        <p class="footer-lema">"Nada es verdad. Todo esta permitido." &mdash; Altair Ibn-La'Ahad</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMobile').classList.toggle('activo');
+        }
+    </script>
+
+</body>
+</html>
